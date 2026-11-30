@@ -1,0 +1,7 @@
+environment:
+  orgIdentifier: TestDataSourceRemoteEnvironment_hzbsJM
+  projectIdentifier: TestDataSourceRemoteEnvironment_hzbsJM
+  identifier: TestDataSourceRemoteEnvironment_hzbsJM
+  tags: {}
+  name: TestDataSourceRemoteEnvironment_hzbsJM
+  type: PreProduction
