@@ -1,0 +1,7 @@
+environment:
+  orgIdentifier: TestDataSourceRemoteEnvironment_uleTNd
+  projectIdentifier: TestDataSourceRemoteEnvironment_uleTNd
+  identifier: TestDataSourceRemoteEnvironment_uleTNd
+  tags: {}
+  name: TestDataSourceRemoteEnvironment_uleTNd
+  type: PreProduction
