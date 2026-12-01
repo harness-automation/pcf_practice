@@ -1,0 +1,7 @@
+environment:
+  orgIdentifier: TestDataSourceRemoteEnvironment_Ds8v2H
+  projectIdentifier: TestDataSourceRemoteEnvironment_Ds8v2H
+  identifier: TestDataSourceRemoteEnvironment_Ds8v2H
+  tags: {}
+  name: TestDataSourceRemoteEnvironment_Ds8v2H
+  type: PreProduction
