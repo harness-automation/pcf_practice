@@ -1,0 +1,7 @@
+environment:
+  orgIdentifier: TestDataSourceRemoteEnvironment_PBvAJ4
+  projectIdentifier: TestDataSourceRemoteEnvironment_PBvAJ4
+  identifier: TestDataSourceRemoteEnvironment_PBvAJ4
+  tags: {}
+  name: TestDataSourceRemoteEnvironment_PBvAJ4
+  type: PreProduction
