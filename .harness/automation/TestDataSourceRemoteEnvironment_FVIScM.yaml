@@ -1,0 +1,7 @@
+environment:
+  orgIdentifier: TestDataSourceRemoteEnvironment_FVIScM
+  projectIdentifier: TestDataSourceRemoteEnvironment_FVIScM
+  identifier: TestDataSourceRemoteEnvironment_FVIScM
+  tags: {}
+  name: TestDataSourceRemoteEnvironment_FVIScM
+  type: PreProduction
