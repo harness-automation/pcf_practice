@@ -1,0 +1,7 @@
+environment:
+  orgIdentifier: TestDataSourceRemoteEnvironment_YD5gXA
+  projectIdentifier: TestDataSourceRemoteEnvironment_YD5gXA
+  identifier: TestDataSourceRemoteEnvironment_YD5gXA
+  tags: {}
+  name: TestDataSourceRemoteEnvironment_YD5gXA
+  type: PreProduction
