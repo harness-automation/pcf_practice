@@ -1,0 +1,7 @@
+environment:
+  orgIdentifier: TestDataSourceRemoteEnvironment_nRNExp
+  projectIdentifier: TestDataSourceRemoteEnvironment_nRNExp
+  identifier: TestDataSourceRemoteEnvironment_nRNExp
+  tags: {}
+  name: TestDataSourceRemoteEnvironment_nRNExp
+  type: PreProduction
