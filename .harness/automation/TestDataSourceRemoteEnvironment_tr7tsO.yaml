@@ -1,0 +1,7 @@
+environment:
+  orgIdentifier: TestDataSourceRemoteEnvironment_tr7tsO
+  projectIdentifier: TestDataSourceRemoteEnvironment_tr7tsO
+  identifier: TestDataSourceRemoteEnvironment_tr7tsO
+  tags: {}
+  name: TestDataSourceRemoteEnvironment_tr7tsO
+  type: PreProduction
