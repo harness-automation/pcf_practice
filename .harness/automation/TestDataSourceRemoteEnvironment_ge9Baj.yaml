@@ -1,0 +1,7 @@
+environment:
+  orgIdentifier: TestDataSourceRemoteEnvironment_ge9Baj
+  projectIdentifier: TestDataSourceRemoteEnvironment_ge9Baj
+  identifier: TestDataSourceRemoteEnvironment_ge9Baj
+  tags: {}
+  name: TestDataSourceRemoteEnvironment_ge9Baj
+  type: PreProduction
