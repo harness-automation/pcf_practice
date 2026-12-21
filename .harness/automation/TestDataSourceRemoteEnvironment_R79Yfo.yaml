@@ -1,0 +1,7 @@
+environment:
+  orgIdentifier: TestDataSourceRemoteEnvironment_R79Yfo
+  projectIdentifier: TestDataSourceRemoteEnvironment_R79Yfo
+  identifier: TestDataSourceRemoteEnvironment_R79Yfo
+  tags: {}
+  name: TestDataSourceRemoteEnvironment_R79Yfo
+  type: PreProduction
