@@ -1,0 +1,7 @@
+environment:
+  orgIdentifier: TestDataSourceRemoteEnvironment_Gfcnu_
+  projectIdentifier: TestDataSourceRemoteEnvironment_Gfcnu_
+  identifier: TestDataSourceRemoteEnvironment_Gfcnu_
+  tags: {}
+  name: TestDataSourceRemoteEnvironment_Gfcnu_
+  type: PreProduction
