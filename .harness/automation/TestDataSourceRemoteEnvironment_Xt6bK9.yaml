@@ -1,0 +1,7 @@
+environment:
+  orgIdentifier: TestDataSourceRemoteEnvironment_Xt6bK9
+  projectIdentifier: TestDataSourceRemoteEnvironment_Xt6bK9
+  identifier: TestDataSourceRemoteEnvironment_Xt6bK9
+  tags: {}
+  name: TestDataSourceRemoteEnvironment_Xt6bK9
+  type: PreProduction
